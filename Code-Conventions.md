@@ -167,9 +167,9 @@ As a result, unit generators are defined as "that-ist" objects, and property/arr
 
 All files should be linted with [JSHnit](http://jshint.com). The follow JSHint options should be included at the top of each Flocking JavaScript file:
 
-/*jslint white: false, vars: true, newcap: true, regexp: true, browser: true,
-    forin: true, continue: true, nomen: true, bitwise: true, maxerr: 100,
-    indent: 4, plusplus: true, todo: true, culy: true, camelCase: true, eqeqeq: true,
-    freeze: true, latedef: true, noarg: true, nonew: true, quotmark: double, undef: true,
-    unused: true, strict: true, asi: false, boss: false, evil: false, expr: false,
-    funcscope: false*/
+    /*jslint white: false, vars: true, newcap: true, regexp: true, browser: true,
+        forin: true, continue: true, nomen: true, bitwise: true, maxerr: 100,
+        indent: 4, plusplus: true, todo: true, culy: true, camelCase: true, eqeqeq: true,
+        freeze: true, latedef: true, noarg: true, nonew: true, quotmark: double, undef: true,
+        unused: true, strict: true, asi: false, boss: false, evil: false, expr: false,
+        funcscope: false*/
