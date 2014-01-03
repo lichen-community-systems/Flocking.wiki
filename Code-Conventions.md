@@ -67,10 +67,12 @@ Function assigned to a public namespace:
 ### Quotes
 
 Flocking uses double quotes:
-var double = "I am wrapped in double quotes";
+
+    var double = "I am wrapped in double quotes";
 
 Inner quoting should use double outside and single inside:
-var html = "<div id='my-id'></div>";
+
+    var html = "<div id='my-id'></div>";
 
 ### Type Checking
 
