@@ -3,7 +3,7 @@ Flocking's code conventions are a hybrid of styles from several sources. They ar
 
 Unfortunately over the years, Douglas Crockford descended into a cranky, [abusive](https://github.com/douglascrockford/JSLint/pull/29), and absolutist mentality to code conventions and the role of his [JSLint](http://jslint.com) checker in enforcing his personal style. This has made it untenable for most developers to use JSLint and follow the good parts style.
 
-As a result, Flocking continues to borrow the "good parts" from the Good Parts style and combines it with some of the conventions (but not all) promoted by the [jQuery Style Guide](http://contribute.jquery.org/style-guide/js/) and Rick Waldron's [Idiomatic JavaScript](https://github.com/rwaldron/idiomatic.js/).
+As a result, Flocking continues to borrow the "good parts" from the Good Parts style and combines it with some of the conventions (but not all) promoted by the [jQuery Style Guide](http://contribute.jquery.org/style-guide/js/) and Rick Waldron's [Idiomatic JavaScript](https://github.com/rwaldron/idiomatic.js/). Thanks to both of these guides for their example code, which I have liberally borrowed.
 
 The reality is that code conventions are one of the biggest sources of meaningless arguments and "[bike shed](http://en.wikipedia.org/wiki/Parkinson%27s_law_of_triviality)" debates that distract a community from the real work. These Flocking code conventions are intended not as a definitive set of rules but as a general set of guidelines from which a productive collaboration can be formed.
 
