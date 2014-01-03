@@ -1,4 +1,3 @@
-
 ## Overview
 Flocking's code conventions are a hybrid of styles from several sources. They are heavily influenced by the stylistic approach of [Fluid Infusion](http://wiki.fluidproject.org/display/fluid/Coding+and+Commit+Standards#CodingandCommitStandards-CodeConventions), which in turn is influenced by Douglas Crockford's [Good Parts](http://javascript.crockford.com/code.html) style.
 
@@ -88,11 +87,13 @@ Built-in types (with the exception of arrays) should be checked using typeof wit
 The non-coercive operators comparison operators should always be used:
 
 Always:
+
     if (foo === 1) {
 
     }
 
 Never:
+
     if (foo == 1) {
 
     }
