@@ -1,6 +1,6 @@
 # Flocking Release Plan
 
-## 0.1.0: Ship. It.
+## 0.1.0: Essential Unit Generators and Better WebAudio API Integration
 * Sample-accurate change unit generator
 * Envelope generator
 * WebAudio API-based audio file decoding
