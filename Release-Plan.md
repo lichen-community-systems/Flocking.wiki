@@ -1,0 +1,63 @@
+# Flocking Release Plan
+
+## 0.1.0: Ship. It.
+* Sample-accurate change unit generator
+* Envelope generator
+* WebAudio API-based audio file decoding
+* Support for MediaStreamSourceNode
+* User-specifiable channel counts (rather than always using the max)
+* Band-limited oscillators
+
+## 0.2.0: Internal Refactoring
+* Improved factoring of core components (merge in the graphical-ioc branch)
+ * View layout buttons in graphical playground, graphical mode hidden by default
+ * Fix JS/JSON mode bugs in CodeMirror editor
+ * Fix obvious bugs in graphical view (errors, failure to properly render, styling)
+* <code>flock.define()</code> for more easier declarative coding
+* Migrate website to Digital Ocean
+* Migrate mailing lists to Threadable or an alternative
+
+## 0.3.0: Web Audio Islands
+* SignalEvaluator
+* JSON Specification for wiring up WebAudio nodes
+* Wire specifications
+ * Refactor graphical rendering to support wire specifications
+
+## 0.4.0: Documentation
+* Awesome getting started tutorial
+* Documentation for all unit generators
+* How to reuse and extend other synths
+
+## 0.5.0: Input Mapping
+* Input mapper 
+* Finish MIDI support
+* Out of the box support for OSC.js
+
+## 0.6.0: Performance Optimization, Round 1
+* Functions + state for main sample processing loop
+* Optimize all hot paths
+* remove Infusion events and invokers from the main processing loop
+
+## 0.7.0: New Scheduler
+* New scheduler API, including the ability to:
+ * create synths
+ * manipulate the environment (e.g. add synths, remove them)
+ * destroy old synths
+ * support for value expressions (e.g. ${synth.freq})
+* Block-accurate, inline scheduler
+
+## 0.8.0: Live coding support
+* Refactor [eight by eight](https://github.com/colinbdclark/compositions/tree/master/eightbyeight) into new "live data" environment
+* Add the ability to load a JSON file containing a band/synthDef
+* On the fly modification of synth parameters converted into change specifications using the ChangeApplier
+
+## 1.0.0: Round 2 performance
+* Functions + state for all unit generators
+
+## 1.1.0: Collaborative Playground
+* Support for file management
+  * Create, delete, save
+* New view for selecting and creating
+* OAuth integration with Github
+* Gist persistence manager
+* PouchDB-based local caching, wrapped with a similar REST-style API to Gist’s
