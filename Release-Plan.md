@@ -2,11 +2,11 @@
 
 ## 0.1.0: Essential Unit Generators and Better WebAudio API Integration
 * Sample-accurate change unit generator
-* Envelope generator
-* WebAudio API-based audio file decoding
-* Support for MediaStreamSourceNode
-* User-specifiable channel counts (rather than always using the max)
-* Band-limited oscillators
+* [Envelope generator](https://github.com/colinbdclark/Flocking/issues/8)
+* [WebAudio API-based audio file decoding](https://github.com/colinbdclark/Flocking/issues/68)
+* [Support for MediaElementAudioSourceNode](https://github.com/colinbdclark/Flocking/issues/87)
+* [User-specifiable channel counts](https://github.com/colinbdclark/Flocking/issues/88) (rather than always using the max)
+* [Band-limited oscillators](https://github.com/colinbdclark/Flocking/issues/89)
 
 ## 0.2.0: Internal Refactoring
 * Improved factoring of core components (merge in the graphical-ioc branch)
