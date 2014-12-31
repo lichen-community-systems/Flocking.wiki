@@ -19,9 +19,8 @@
 
 ## 0.3.0: Web Audio Islands
 * SignalEvaluator
-* JSON Specification for wiring up WebAudio nodes
-* Wire specifications
- * Refactor graphical rendering to support wire specifications
+* JSON Specification for wiring up WebAudio nodes ([sketches](https://gist.github.com/colinbdclark/09ebaf3306448ddbdada))
+* Refactor graphical renderer to support wire specifications
 
 ## 0.4.0: Documentation
 * Awesome getting started tutorial
