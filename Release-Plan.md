@@ -1,12 +1,12 @@
 # Flocking Release Plan
 
 ## 0.1.0: Essential Unit Generators and Better WebAudio API Integration
-* Sample-accurate change unit generator
-* [Envelope generator](https://github.com/colinbdclark/Flocking/issues/8)
-* [WebAudio API-based audio file decoding](https://github.com/colinbdclark/Flocking/issues/68)
-* [Support for MediaElementAudioSourceNode](https://github.com/colinbdclark/Flocking/issues/87)
-* [User-specifiable channel counts](https://github.com/colinbdclark/Flocking/issues/88) (rather than always using the max)
-* [Band-limited oscillators](https://github.com/colinbdclark/Flocking/issues/89)
+* :white_check_mark: Sample-accurate change unit generator
+* :white_check_mark: [Envelope generator](https://github.com/colinbdclark/Flocking/issues/8)
+* :white_check_mark: [WebAudio API-based audio file decoding](https://github.com/colinbdclark/Flocking/issues/68)
+* :white_check_mark: [Support for MediaElementAudioSourceNode](https://github.com/colinbdclark/Flocking/issues/87)
+* :white_check_mark: [User-specifiable channel counts](https://github.com/colinbdclark/Flocking/issues/88) (rather than always using the max)
+* :white_check_mark: [Band-limited oscillators](https://github.com/colinbdclark/Flocking/issues/89)
 
 ## 0.2.0: Internal Refactoring
 * Improved factoring of core components (merge in the graphical-ioc branch)
