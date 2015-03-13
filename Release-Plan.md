@@ -16,7 +16,7 @@
   * remove Infusion events and invokers from the main processing loop
 * <code>flock.define()</code> for more easier declarative coding
 * Migrate website to Digital Ocean
-* Migrate mailing lists to the Fluid Project
+* :white_check_mark: Migrate mailing lists to the Fluid Project
 
 ## 0.3.0: Live coding support
 * Refactor [eight by eight](https://github.com/colinbdclark/compositions/tree/master/eightbyeight) into new "live data" environment
