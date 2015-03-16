@@ -17,7 +17,7 @@
 * <code>flock.define()</code> for more easier declarative coding
 * ["Generous" JSON parser](https://github.com/colinbdclark/generous-json) and CodeMirror mode that supports unquoted keys and comments
 * Expression parser that supports mathematical expressions, references to constants, etc. in JSON
-* Migrate website to Digital Ocean
+* Migrate website to more reliable hosting and change to stable branch
 * :white_check_mark: Migrate mailing lists to the Fluid Project
 
 ## 0.3.0: Live coding support
