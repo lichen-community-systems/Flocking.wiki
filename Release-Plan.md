@@ -15,7 +15,7 @@
   * Optimize all hot paths
   * remove Infusion events and invokers from the main processing loop
 * <code>flock.define()</code> for more easier declarative coding
-* "Generous" JSON parser that supports unquoted keys and comments
+* ["Generous" JSON parser](https://github.com/colinbdclark/generous-json) and CodeMirror mode that supports unquoted keys and comments
 * Expression parser that supports mathematical expressions, references to constants, etc. in JSON
 * Migrate website to Digital Ocean
 * :white_check_mark: Migrate mailing lists to the Fluid Project
