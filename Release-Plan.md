@@ -15,6 +15,8 @@
   * Optimize all hot paths
   * remove Infusion events and invokers from the main processing loop
 * <code>flock.define()</code> for more easier declarative coding
+* "Generous" JSON parser that supports unquoted keys and comments
+* Expression parser that supports mathematical expressions, references to constants, etc. in JSON
 * Migrate website to Digital Ocean
 * :white_check_mark: Migrate mailing lists to the Fluid Project
 
@@ -30,7 +32,6 @@
 
 ## 0.5.0: Return of the Visual Playground
  * Rewrite the visual playground and underlying synthDef/ugenDef parsing logic
- * Implement a minimal expression parser (supporting mathematical expressions, references to constants, etc.)
  * Graceful handling of parsing and rendering errors (to make writing code while visualizing it smoother)
  * Optimize the rendering performance
 
