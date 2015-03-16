@@ -9,6 +9,8 @@
 * :white_check_mark: [Band-limited oscillators](https://github.com/colinbdclark/Flocking/issues/89)
 
 ## 0.2.0: Internal Refactoring
+* :white_check_mark: Migrate website to more reliable hosting and change to stable branch
+* :white_check_mark: Migrate mailing lists to the Fluid Project
 * Improved factoring of core components (merge in the graphical-ioc branch)
 * Performance improvements
   * Functions + state for main sample processing loop
@@ -17,8 +19,6 @@
 * <code>flock.define()</code> for more easier declarative coding
 * ["Generous" JSON parser](https://github.com/colinbdclark/generous-json) and CodeMirror mode that supports unquoted keys and comments
 * Expression parser that supports mathematical expressions, references to constants, etc. in JSON
-* Migrate website to more reliable hosting and change to stable branch
-* :white_check_mark: Migrate mailing lists to the Fluid Project
 
 ## 0.3.0: Live coding support
 * Refactor [eight by eight](https://github.com/colinbdclark/compositions/tree/master/eightbyeight) into new "live data" environment
