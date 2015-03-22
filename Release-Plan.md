@@ -1,21 +1,14 @@
 # Flocking Release Plan
 
-## 0.1.0: Essential Unit Generators and Better WebAudio API Integration
-* :white_check_mark: Sample-accurate change unit generator
-* :white_check_mark: [Envelope generator](https://github.com/colinbdclark/Flocking/issues/8)
-* :white_check_mark: [WebAudio API-based audio file decoding](https://github.com/colinbdclark/Flocking/issues/68)
-* :white_check_mark: [Support for MediaElementAudioSourceNode](https://github.com/colinbdclark/Flocking/issues/87)
-* :white_check_mark: [User-specifiable channel counts](https://github.com/colinbdclark/Flocking/issues/88) (rather than always using the max)
-* :white_check_mark: [Band-limited oscillators](https://github.com/colinbdclark/Flocking/issues/89)
-
 ## 0.2.0: Internal Refactoring
 * :white_check_mark: Migrate website to more reliable hosting and change to stable branch
 * :white_check_mark: Migrate mailing lists to the Fluid Project
+* Ability to record to a buffer and save it as a WAVE file
 * Improved factoring of core components (merge in the graphical-ioc branch)
 * Performance improvements
   * Functions + state for main sample processing loop
   * Optimize all hot paths
-  * remove Infusion events and invokers from the main processing loop
+  :white_check_mark: remove Infusion events and invokers from the main processing loop
 * <code>flock.define()</code> for more easier declarative coding
 * ["Generous" JSON parser](https://github.com/colinbdclark/generous-json) and CodeMirror mode that supports unquoted keys and comments
 * Expression parser that supports mathematical expressions, references to constants, etc. in JSON
@@ -63,3 +56,13 @@
 * OAuth integration with Github
 * Gist persistence manager
 * PouchDB-based local caching, wrapped with a similar REST-style API to Gist’s
+
+# Shipped
+
+## 0.1.0: Essential Unit Generators and Better WebAudio API Integration
+* :white_check_mark: Sample-accurate change unit generator
+* :white_check_mark: [Envelope generator](https://github.com/colinbdclark/Flocking/issues/8)
+* :white_check_mark: [WebAudio API-based audio file decoding](https://github.com/colinbdclark/Flocking/issues/68)
+* :white_check_mark: [Support for MediaElementAudioSourceNode](https://github.com/colinbdclark/Flocking/issues/87)
+* :white_check_mark: [User-specifiable channel counts](https://github.com/colinbdclark/Flocking/issues/88) (rather than always using the max)
+* :white_check_mark: [Band-limited oscillators](https://github.com/colinbdclark/Flocking/issues/89)
