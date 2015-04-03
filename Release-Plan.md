@@ -5,6 +5,7 @@
 * :white_check_mark: Migrate mailing lists to the Fluid Project
 * :white_check_mark: Ability to record to a buffer and save it as a WAVE file
 * Basic, view-only version of the Flocking "live" graphical Playground
+* Playground's play button should fade in and out smoothly to avoid clicks
 * Improved factoring of core components (merge in the graphical-ioc branch), removal of hard-coded references to <code>flock.environment</code>
 * Performance improvements
   * Functions + state for main sample processing loop
