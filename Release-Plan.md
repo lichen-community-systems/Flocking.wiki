@@ -8,7 +8,7 @@
 * Improved factoring of core components (merge in the graphical-ioc branch), removal of hard-coded references to <code>flock.environment</code>
 * Performance improvements
   * Functions + state for main sample processing loop
-  :white_check_mark: remove Infusion events and invokers from the main processing loop
+  * :white_check_mark: remove Infusion events and invokers from the main processing loop
 * <code>flock.define()</code> for easier declaration of named, shareable synths
 
 ## 0.3.0: Wire Specifications
