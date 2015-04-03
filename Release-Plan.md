@@ -1,55 +1,65 @@
 # Flocking Release Plan
 
-## 0.2.0: Internal Refactoring
+## 0.2.0: Internal Refactoring and Early Live Playground
 * :white_check_mark: Migrate website to more reliable hosting and change to stable branch
 * :white_check_mark: Migrate mailing lists to the Fluid Project
-* Ability to record to a buffer and save it as a WAVE file
-* Improved factoring of core components (merge in the graphical-ioc branch)
+* :white_check_mark: Ability to record to a buffer and save it as a WAVE file
+* Basic, view-only version of the Flocking "live" graphical Playground
+* Improved factoring of core components (merge in the graphical-ioc branch), removal of hard-coded references to <code>flock.environment</code>
 * Performance improvements
   * Functions + state for main sample processing loop
-  * Optimize all hot paths
   :white_check_mark: remove Infusion events and invokers from the main processing loop
-* <code>flock.define()</code> for more easier declarative coding
-* ["Generous" JSON parser](https://github.com/colinbdclark/generous-json) and CodeMirror mode that supports unquoted keys and comments
-* Expression parser that supports mathematical expressions, references to constants, etc. in JSON
+* <code>flock.define()</code> for easier declaration of named, shareable synths
 
-## 0.3.0: Live coding support
-* Refactor [eight by eight](https://github.com/colinbdclark/compositions/tree/master/eightbyeight) into new "live data" environment
-* Add the ability to load a JSON file containing a band/synthDef
-* On the fly modification of synth parameters converted into change specifications using the ChangeApplier
+## 0.3.0: Wire Specifications
+* Complete rewrite of the Flocking interpreter (a.k.a. the parser) to be more modular
+* Support the separation and naming of unit generators with wire specifications, which will enable one unit generator to be hooked up as the input to more than one other unit generator ([sketches](https://gist.github.com/colinbdclark/09ebaf3306448ddbdada))
+* Consider an expression syntax (compatible with Infusion) that will allow for a more terse means of wiring
+* Refactor the Live Playground to support wire specifications
 
 ## 0.4.0: Web Audio Islands
 * SignalEvaluator
-* JSON Specification for wiring up WebAudio nodes ([sketches](https://gist.github.com/colinbdclark/09ebaf3306448ddbdada))
-* Refactor graphical renderer to support wire specifications
+* JSON Specification for wiring up WebAudio nodes 
+* Ability to connect synths up to other synths directly, rather than depending on buses
 
-## 0.5.0: Return of the Visual Playground
- * Rewrite the visual playground and underlying synthDef/ugenDef parsing logic
- * Graceful handling of parsing and rendering errors (to make writing code while visualizing it smoother)
- * Optimize the rendering performance
+## 0.5.0: New Scheduler
+* New scheduler API, including the ability to:
+ * create synths
+ * manipulate the environment (e.g. add synths, remove them, destroy them)
+ * use value expressions (e.g. <code>${synth.freq}</code>) anywhere within a change specification
+* Block-accurate scheduling
+* Ability to inject change unit generators for sample-accuracy when scheduling value changes
+* Ability to schedule WebAudio AudioParams declaratively
 
-## 0.6.0: Input Mapping
+## 0.6.0: Live, On the Fly Data Merging
+* ["Generous" JSON parser](https://github.com/colinbdclark/generous-json) and CodeMirror mode that supports unquoted keys, comments, and line/character index metadata
+* Expression parser that supports mathematical expressions, references to constants, etc. in JSON
+* Ability to load a JSON file containing a band/synthDef from the local file system or a URL
+* Refactor flock.synth so its synthDef is a "live model," where all changes to the unit generator graph are mediated by the ChangeApplier and take effect on-the-fly
+
+## 0.7.0: Input Mapping
 * Input mapper 
 * Finish MIDI support
 * Out of the box support for OSC.js
 
-## 0.7.0: Documentation
+## 0.8.0: Improved Visual Playground
+ * Rewrite the visual playground and underlying synthDef/ugenDef parsing logic
+ * Replace JSPlumb with [Cytoscape](http://js.cytoscape.org/) or equivalent
+ * Better visual representations for unit generators, envelopes, etc. (i.e. render them directly)
+ * Support for rendering multiple synths and bands
+ * Support for rendering common Infusion IoC expressions
+ * Add ability to edit unit generator graphs
+
+## 0.9.0: Documentation
 * Awesome getting started tutorial
 * Documentation for all unit generators
 * How to reuse and extend other synths
 
-## 0.8.0: New Scheduler
-* New scheduler API, including the ability to:
- * create synths
- * manipulate the environment (e.g. add synths, remove them)
- * destroy old synths
- * support for value expressions (e.g. ${synth.freq})
-* Block-accurate, inline scheduler
-
-## 0.9.0: Unit Generator Performance Optimization
+## 1.0.0: Unit Generator Performance Optimization
 * Functions + state for all unit generators
+* Further optimize all hot paths
 
-## 1.0.0: Collaborative Playground
+## 1.1.0: Collaborative Playground
 * Support for file management
   * Create, delete, save
 * New view for selecting and creating
