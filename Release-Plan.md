@@ -3,9 +3,9 @@
 ## 0.2.0: Internal Refactoring and Early Live Playground
 * :white_check_mark: Migrate website to more reliable hosting and change to stable branch
 * :white_check_mark: Migrate mailing lists to the Fluid Project
-* :white_check_mark: Ability to record to a buffer and save it as a WAVE file
 * :white_check_mark: Basic, view-only version of the Flocking "live" graphical Playground
 * :white_check_mark: Playground's play button should fade in and out smoothly to avoid clicks
+* Ability to record to a buffer and asynchronously save it as a WAVE file
 * Block-accurate scheduling
 * Improved factoring of core components (merge in the graphical-ioc branch), removal of hard-coded references to <code>flock.environment</code>
 * Performance improvements
