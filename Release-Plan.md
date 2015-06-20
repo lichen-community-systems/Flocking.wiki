@@ -4,13 +4,15 @@
 * :white_check_mark: Migrate website to more reliable hosting and change to stable branch
 * :white_check_mark: Migrate mailing lists to the Fluid Project
 * :white_check_mark: Ability to record to a buffer and save it as a WAVE file
-* Basic, view-only version of the Flocking "live" graphical Playground
-* Playground's play button should fade in and out smoothly to avoid clicks
+* :white_check_mark: Basic, view-only version of the Flocking "live" graphical Playground
+* :white_check_mark: Playground's play button should fade in and out smoothly to avoid clicks
+* Block-accurate scheduling
 * Improved factoring of core components (merge in the graphical-ioc branch), removal of hard-coded references to <code>flock.environment</code>
 * Performance improvements
   * Functions + state for main sample processing loop
   * :white_check_mark: remove Infusion events and invokers from the main processing loop
-* <code>flock.define()</code> for easier declaration of named, shareable synths
+* Upgrade to latest version of Infusion 2.0.0-alpha
+* Alias <code>fluid.defaults</code> to <code>flock.def</code> for easier declaration of named, shareable synths
 
 ## 0.3.0: Wire Specifications
 * Complete rewrite of the Flocking interpreter (a.k.a. the parser) to be more modular
@@ -23,12 +25,11 @@
 * JSON Specification for wiring up WebAudio nodes 
 * Ability to connect synths up to other synths directly, rather than depending on buses
 
-## 0.5.0: New Scheduler
+## 0.5.0: Improved Scheduler
 * New scheduler API, including the ability to:
  * create synths
  * manipulate the environment (e.g. add synths, remove them, destroy them)
  * use value expressions (e.g. <code>${synth.freq}</code>) anywhere within a change specification
-* Block-accurate scheduling
 * Ability to inject change unit generators for sample-accuracy when scheduling value changes
 * Ability to schedule WebAudio AudioParams declaratively
 
