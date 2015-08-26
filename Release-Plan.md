@@ -6,7 +6,7 @@
 * :white_check_mark: Basic, view-only version of the Flocking "live" graphical Playground
 * :white_check_mark: Playground's play button should fade in and out smoothly to avoid clicks
 * :white_check_mark: Ability to record to a buffer and asynchronously save it as a WAVE file
-* Block-accurate scheduling
+* Block-accurate scheduling (via [Bergson](https://github.com/colinbdclark/bergson))
 * Improved factoring of core components
   * :white_check_mark: Merge in the graphical-ioc branch
   * Remove all hard-coded references to <code>flock.environment</code>
