@@ -12,7 +12,7 @@
   * Remove all hard-coded references to <code>flock.environment</code>
 * Performance improvements
   * :white_check_mark: remove Infusion events and invokers from the main processing loop
-  * Functions + state for main sample processing loop
+  * :white_check_mark: Functions + state for main sample processing loop
 * Block-accurate scheduling (via [Bergson](https://github.com/colinbdclark/bergson))
 
 ## 0.3.0: Wire Specifications
