@@ -27,9 +27,9 @@ Flocking wouldn't have lasted this long without its community. I am frequently s
 
 In particular, I want to thank a few specific people who have influenced and supported Flocking over the years:
 
-* [Antranig Basman](https://github.com/amb26), whose ideas are everywhere in Flocking, and who patiently watched me make all-too-familiar mistakes so that I could learn them on my own, yet was always full of supportive ideas along the way.
+* [Antranig Basman](https://github.com/amb26), whose ideas are everywhere in Flocking, and who patiently watched me make all-too-familiar mistakes so that I could learn them on my own, yet was always full of supportive suggestions along the way.
 * [Adam Tindale](https://github.com/drart), whose immediate enthusiasm for and adoption of Flocking at an early phase in the project gave me incentive to fix bugs, and his encyclopedia knowledge of computer music systems gave me a a comparative framework with which to develop new features. Not to mention his always-virtuosic performances and compositions made with Flocking!
-* Alex Geddie, who has patiently answered endless questions about signal processing, SuperCollider, and computer music usability over the years. His aesthetic sensibility is everywhere in Flocking.
+* Alex Geddie, who has patiently answered endless questions about signal processing, SuperCollider, and computer music usability over the years. His aesthetic sensibility can be found throughout Flocking.
 * [Darcie Clark](http://darcieclark.com), who waited patiently on countless occasions for me to finish writing a unit test or tracing a bug before eating dinner, and for recognizing the importance of Flocking on my creative and social life.
 
 Happy birthday, Flocking. Here's to five more years of weird and wonderful creative explorations!
