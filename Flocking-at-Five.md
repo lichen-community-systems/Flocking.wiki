@@ -12,7 +12,7 @@ Throughout Flocking's development, I have used it extensively in my own creative
 
 Recently, I've used Flocking to create:
 
- * two of recent digitally-processed videos, [In Passing](https://vimeo.com/129741379) and [Tofino](https://github.com/colinbdclark/tofino)
+ * two digitally-processed videos, [In Passing](https://vimeo.com/129741379) and [Tofino](https://github.com/colinbdclark/tofino)
  * soundtracks for [Izabella Pruska-Oldenhof](https://vimeo.com/izabellapruskaoldenhof)'s recent film, [Font Màgica](https://iffr.com/en/2016/films/font-m-gica) and her video installation, [Relics of Lumen](http://www.ryerson.ca/ric/exhibitions/Lumen.html)
 
 Development on Flocking has been quiet recently, largely on account of my finishing an [MFA thesis](https://github.com/colinbdclark/mfa-thesis) while launching [a major new personalized accessibility project](http://www.ed.gov/news/press-releases/us-department-education-awards-20-million-increase-access-information-and-communication-technologies-individuals-disabilities). However, as my time starts to free up over the next few months, I will be working more on Flocking again. I have a number of [major new features planned](Release-Plan) in the next year, including:
