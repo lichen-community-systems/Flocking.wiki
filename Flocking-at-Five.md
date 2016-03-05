@@ -34,3 +34,4 @@ In particular, I want to thank a few specific people who have influenced and sup
 
 Happy birthday, Flocking. Here's to five more years of weird and wonderful creative explorations!
 
+![Slice of cake with five candles and a bottle of sparkling wine.](http://colinclark.org/cake-for-flocking.jpg)
