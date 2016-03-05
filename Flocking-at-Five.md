@@ -10,10 +10,10 @@ Achieving these goals will take time, patience, and a lot of creativity. Inspire
 
 Throughout Flocking's development, I have used it extensively in my own creative practice to make videos, music, sound installations, and film soundtracks. Developing Flocking has been a huge creative catalyst for me. It has pushed and pulled my work in strange directions: sometimes towards complex sound and video modulations that combine Flocking with [Aconite](https://github.com/colinbdclark/aconite); at other times, working on Flocking has driven me away from computational art entirely, seeking a break from programming in quiet, meditative [observations with my camera](https://vimeo.com/colinbdclark). Even when I'm not using Flocking to make art, I still feel its presence in and influence on my way of seeing and hearing the world.
 
-Recently, Flocking has recently been used to create:
+Recently, I've used Flocking to create:
 
- * Two of my recent digitally-processed videos, [In Passing](https://vimeo.com/129741379) and [Tofino](https://github.com/colinbdclark/tofino)
- * The soundtracks for [Izabella Pruska-Oldenhof](https://vimeo.com/izabellapruskaoldenhof)'s recent film, [Font Màgica](https://iffr.com/en/2016/films/font-m-gica) and her video installation, [Relics of Lumen](http://www.ryerson.ca/ric/exhibitions/Lumen.html)
+ * two of recent digitally-processed videos, [In Passing](https://vimeo.com/129741379) and [Tofino](https://github.com/colinbdclark/tofino)
+ * soundtracks for [Izabella Pruska-Oldenhof](https://vimeo.com/izabellapruskaoldenhof)'s recent film, [Font Màgica](https://iffr.com/en/2016/films/font-m-gica) and her video installation, [Relics of Lumen](http://www.ryerson.ca/ric/exhibitions/Lumen.html)
 
 Development on Flocking has been quiet recently, largely on account of my finishing an [MFA thesis](https://github.com/colinbdclark/mfa-thesis) while launching [a major new personalized accessibility project](http://www.ed.gov/news/press-releases/us-department-education-awards-20-million-increase-access-information-and-communication-technologies-individuals-disabilities). However, as my time starts to free up over the next few months, I will be working more on Flocking again. I have a number of [major new features planned](Release-Plan) in the next year, including:
 
