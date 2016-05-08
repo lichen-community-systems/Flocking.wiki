@@ -9,29 +9,38 @@
 * :white_check_mark: Upgrade to latest version of Infusion 2.0.0-beta
 * Improved factoring of core components
   * :white_check_mark: Merge in the graphical-ioc branch
-  * Remove all hard-coded references to <code>flock.environment</code>
+  * :white_check_mark: Remove all hard-coded references to <code>flock.environment</code>
 * Performance improvements
   * :white_check_mark: remove Infusion events and invokers from the main processing loop
   * :white_check_mark: Functions + state for main sample processing loop
-* Block-accurate scheduling (via [Bergson](https://github.com/colinbdclark/bergson))
+* Better error reporting in new Playground
+* Comprehensive, basic tutorial for using Flocking, including:
+  ** How to create synths
+  ** How to start and stop the environment and add/remove synths in the environment
+  ** How to sequence and schedule in-graph changes (using <code>flock.sequencer</code> and <code>flock.change</code>)
+  ** How to schedule other events using the bare Schedule API (i.e. <code>once()</code>, <code>repeat()</code>, and <code>clear()</code>
+* Reference documentation for all unit generators
 
-## 0.3.0: Wire Specifications
+## 0.3.0: Scheduling and Input Mapping
+* Block-accurate scheduling (via [Bergson](https://github.com/colinbdclark/bergson))
+* Declarative means to perform all major actions in Flocking via the scheduler (and eventually via OSC-style remoting), including:
+  ** Create, add, remove, and destroy synths
+  ** Update synth values
+  ** Start and stop the environment
+* Improvements to <code>flock.modelSynth</code>, which will become the default 
+* Improved MIDI support
+* Out of the box support for OSC.js
+
+## 0.4.0: Wire Specifications
 * Complete rewrite of the Flocking interpreter (a.k.a. the parser) to be more modular
 * Support the separation and naming of unit generators with wire specifications, which will enable one unit generator to be hooked up as the input to more than one other unit generator ([sketches](https://gist.github.com/colinbdclark/09ebaf3306448ddbdada))
 * Consider an expression syntax (compatible with Infusion) that will allow for a more terse means of wiring
 * Refactor the Live Playground to support wire specifications
 
-## 0.4.0: Web Audio Islands
+## 0.5.0: Web Audio Islands
 * SignalEvaluator
 * JSON Specification for wiring up WebAudio nodes 
 * Ability to connect synths up to other synths directly, rather than depending on buses
-
-## 0.5.0: Improved Scheduler
-* New scheduler API, including the ability to:
- * create synths
- * manipulate the environment (e.g. add synths, remove them, destroy them)
- * use value expressions (e.g. <code>${synth.freq}</code>) anywhere within a change specification
-* Ability to inject change unit generators for sample-accuracy when scheduling value changes
 * Ability to schedule WebAudio AudioParams declaratively
 
 ## 0.6.0: Live, On the Fly Data Merging
@@ -39,11 +48,6 @@
 * Expression parser that supports mathematical expressions, references to constants, etc. in JSON
 * Ability to load a JSON file containing a band/synthDef from the local file system or a URL
 * Refactor flock.synth so its synthDef is a "live model," where all changes to the unit generator graph are mediated by the ChangeApplier and take effect on-the-fly
-
-## 0.7.0: Input Mapping
-* Input mapper 
-* Finish MIDI support
-* Out of the box support for OSC.js
 
 ## 0.8.0: Improved Visual Playground
  * Rewrite the visual playground and underlying synthDef/ugenDef parsing logic
@@ -61,6 +65,7 @@
 ## 1.0.0: Unit Generator Performance Optimization
 * Functions + state for all unit generators
 * Further optimize all hot paths
+* Ability to inject change unit generators for sample-accuracy when scheduling value changes
 
 ## 1.1.0: Collaborative Playground
 * Support for file management
