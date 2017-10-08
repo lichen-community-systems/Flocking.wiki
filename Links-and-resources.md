@@ -27,6 +27,4 @@
 
 # Interfacing with Physical Controllers
 * [osc.js](http://github.com/colinbdclark/osc.js) is a fully spec-compliant Open Sound Control library that runs in both the browser and in Node.js
-* [Myo-OSC](https://github.com/thalmic-alpha/MyOSC) is a library that exposes data from the Myo controller via OSC
-* [Myo-Socket.io](https://github.com/thalmic-alpha/myo-socket.io-we) is also a Web Sockets-based library for sending Myo data to the web
 * [Leap Grains](https://github.com/colinbdclark/compositions/tree/master/leap-grains) is an example of using the Leap Motion controller with Flocking, and includes some unit generators for using Leap data to modulate a Flocking synth.
